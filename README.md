@@ -12,3 +12,4 @@ Benefits include the "Standard Savings Account" plus "with Insurance".
 
 
 Develop a decorator pattern approach that will implement the given UML diagram:
+![diagram](https://github.com/bearbau/Cimb-with-Decorator-Pattern/blob/main/UML%20diagram.png?raw=true)
